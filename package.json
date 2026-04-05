@@ -1,0 +1,17 @@
+{
+  "name": "airav-csp",
+  "version": "1.0.0",
+  "description": "Airav影视仓爬虫接口",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
